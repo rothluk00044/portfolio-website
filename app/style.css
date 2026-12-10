@@ -5,3 +5,5 @@
 
 .nav-name,.footer-name{font-size:.9rem;font-weight:700;letter-spacing:.02em}.portrait-line{inset:0;border:1px solid #a49670;z-index:1;pointer-events:none}.contact-bottom{padding-top:2rem}
 .portrait{border:1px solid #a49670}
+
+.about-columns{display:block;max-width:620px}.hero-bottom{justify-content:flex-end}.skills .section-label{padding-top:0;line-height:1.7}

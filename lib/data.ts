@@ -6,7 +6,7 @@ export const riskImages = [
   ['interpretation.png', 'Engineering interpretation and failure pathways'], ['metrics.png', 'Model performance metrics and confusion matrix'], ['trend.png', 'Simulated failure risk trend'],
 ].map(([file, alt]) => ({ src: `/images/risk/${file}`, alt }));
 export const experience = [
-  { company: 'Capgemini', role: 'Associate Applications Consultant', date: 'Aug 2026 — Present', place: 'Houston, TX', text: 'Developing enterprise web applications on a software engineering engagement using .NET, Angular, MongoDB, and SQL/NoSQL technologies.' },
+  { company: 'Capgemini', role: 'Associate Applications Consultant - Custom Cloud Applications', date: 'Aug 2026 — Present', place: 'Houston, TX', text: 'Developing enterprise web applications on a software engineering engagement using .NET, Angular, MongoDB, and SQL/NoSQL technologies.' },
   { company: 'John Deere', role: 'Software Engineering Intern', date: 'May 2025 — Aug 2025', place: 'Moline, IL', text: 'Built CI/CD deployment automation with Python, GitHub Actions, and Azure. Investigated release issues and improved deployment traceability across enterprise workflows.' },
   { company: 'University of Iowa', role: 'Systems Administrator Intern', date: 'Sep 2022 — May 2023', place: 'Iowa City, IA', text: 'Supported Linux systems, servers, networking, and infrastructure troubleshooting.' },
 ];
